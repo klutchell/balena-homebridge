@@ -1,7 +1,7 @@
 # https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker
 # https://github.com/homebridge/docker-homebridge
 # https://hub.docker.com/r/homebridge/homebridge
-FROM homebridge/homebridge:2026-12-19@sha256:55efcde3ecd2252dcc6ca677290ff13127e0030d783fa7e9f5d73dcfe9dfd51f
+FROM homebridge/homebridge:2026-12-22@sha256:3d3a8e879f5ac59800b666a779b24ce5f1fb7cf3a1b418175907a25aaf50bf62
 
 # hadolint ignore=DL3008
 RUN apt-get update && apt-get install -y --no-install-recommends \
